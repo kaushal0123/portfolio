@@ -34,7 +34,7 @@ export default function ContactPage() {
       {/* Page Header */}
       <div className="space-y-3 text-center sm:text-left">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-xs text-emerald-400 font-mono">
-          <span>// START A FREELANCE PROJECT</span>
+          <span>{"// START A FREELANCE PROJECT"}</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
           Let&apos;s Build Your Next Product

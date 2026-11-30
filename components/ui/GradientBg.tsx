@@ -56,18 +56,37 @@ export const BackgroundGradientAnimation = ({
     document.body.style.setProperty("--pointer-color", pointerColor);
     document.body.style.setProperty("--size", size);
     document.body.style.setProperty("--blending-value", blendingValue);
-  }, []);
+  }, [
+    blendingValue,
+    fifthColor,
+    firstColor,
+    fourthColor,
+    gradientBackgroundEnd,
+    gradientBackgroundStart,
+    pointerColor,
+    secondColor,
+    size,
+    thirdColor,
+  ]);
 
   useEffect(() => {
     function move() {
       if (!interactiveRef.current) {
         return;
       }
-      setCurX(curX + (tgX - curX) / 20);
-      setCurY(curY + (tgY - curY) / 20);
-      interactiveRef.current.style.transform = `translate(${Math.round(
-        curX
-      )}px, ${Math.round(curY)}px)`;
+      setCurX((prevCurX) => {
+        const nextX = prevCurX + (tgX - prevCurX) / 20;
+        setCurY((prevCurY) => {
+          const nextY = prevCurY + (tgY - prevCurY) / 20;
+          if (interactiveRef.current) {
+            interactiveRef.current.style.transform = `translate(${Math.round(
+              nextX
+            )}px, ${Math.round(nextY)}px)`;
+          }
+          return nextY;
+        });
+        return nextX;
+      });
     }
 
     move();

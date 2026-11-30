@@ -97,7 +97,7 @@ export default function Home() {
       <section className="space-y-6">
         <div className="space-y-1">
           <span className="text-xs font-mono uppercase tracking-wider text-purple">
-            // HOW I DELIVER VALUE FOR CLIENTS
+            {"// HOW I DELIVER VALUE FOR CLIENTS"}
           </span>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
             Freelance Engineering Services
@@ -144,7 +144,7 @@ export default function Home() {
         <div className="flex items-center justify-between">
           <div>
             <span className="text-xs font-mono uppercase tracking-wider text-cyan-400">
-              // CASE STUDIES &amp; REAL CODE
+              {"// CASE STUDIES & REAL CODE"}
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
               Featured Client &amp; Open-Source Projects
@@ -192,7 +192,7 @@ export default function Home() {
       <section className="space-y-4">
         <div className="space-y-1">
           <span className="text-xs font-mono uppercase tracking-wider text-emerald-400">
-            // INTERACTIVE ARCHITECTURE PROOF
+            {"// INTERACTIVE ARCHITECTURE PROOF"}
           </span>
           <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-center gap-2">
             <FaTerminal className="text-purple" size={17} />

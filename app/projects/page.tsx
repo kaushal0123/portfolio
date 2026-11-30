@@ -14,7 +14,7 @@ export default function ProjectsPage() {
       {/* Page Header */}
       <div className="space-y-3">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple/10 border border-purple/20 text-xs text-purple font-mono">
-          <span>// CLIENT SOLUTIONS &amp; OPEN-SOURCE TOOLING</span>
+          <span>{"// CLIENT SOLUTIONS & OPEN-SOURCE TOOLING"}</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
           Client Projects &amp; Systems Architecture

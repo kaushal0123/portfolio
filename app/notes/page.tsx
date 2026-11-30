@@ -14,7 +14,7 @@ export default function NotesPage() {
       {/* Header */}
       <div className="space-y-3">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple/10 border border-purple/20 text-xs text-purple font-mono">
-          <span>// ENGINEERING NOTES &amp; ARCHITECTURE</span>
+          <span>{"// ENGINEERING NOTES & ARCHITECTURE"}</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
           Technical Writing &amp; System Deep Dives

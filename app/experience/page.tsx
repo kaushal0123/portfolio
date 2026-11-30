@@ -9,7 +9,7 @@ export default function ExperiencePage() {
       {/* Header */}
       <div className="space-y-3">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-xs text-cyan-400 font-mono">
-          <span>// SERVICES &amp; PROFESSIONAL BACKGROUND</span>
+          <span>{"// SERVICES & PROFESSIONAL BACKGROUND"}</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
           Freelance Services &amp; Experience
