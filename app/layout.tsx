@@ -6,9 +6,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Kaushal Kanani | Freelance Full-Stack & Java Spring Boot Engineer",
-  description:
-    "Portfolio of Kaushal Kanani – Freelance Full-Stack & Backend Systems Engineer with dual expertise in Java Spring Boot microservices and Node.js/React modern web apps. Active open-source contributor and Codeforces Specialist (1414 peak).",
+  title: "Kaushal Kanani | Portfolio",
+  description: "Personal Portfolio of Kaushal Kanani",
   keywords: [
     "Kaushal Kanani",
     "Freelance Full Stack Developer",
@@ -27,9 +26,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-      </head>
       <body className="font-sans bg-black-100 text-white min-h-screen flex flex-col antialiased selection:bg-purple/30 selection:text-white">
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange>
           <Navbar />
